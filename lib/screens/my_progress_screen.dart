@@ -4,7 +4,6 @@ import 'package:provider/provider.dart';
 import 'package:percent_indicator/percent_indicator.dart';
 
 import '../providers/data_provider.dart';
-import '../models/course.dart';
 
 class MyProgressScreen extends StatelessWidget {
   const MyProgressScreen({super.key});

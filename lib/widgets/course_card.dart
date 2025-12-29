@@ -40,7 +40,7 @@ class CourseCard extends StatelessWidget {
                     bottomLeft: Radius.circular(15),
                     bottomRight: Radius.circular(15),
                   ),
-                  color: Colors.black.withOpacity(0.6),
+                  color: Colors.black.withAlpha(153),
                 ),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,

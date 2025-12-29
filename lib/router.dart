@@ -1,5 +1,4 @@
 
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:myapp/screens/course_details_screen.dart';
 import 'package:myapp/screens/get_premium_screen.dart';

@@ -31,7 +31,9 @@ class _SplashScreenState extends State<SplashScreen>
     _animationController.forward();
 
     Future.delayed(const Duration(seconds: 3), () {
-      context.go('/');
+      if (mounted) {
+        context.go('/');
+      }
     });
   }
 

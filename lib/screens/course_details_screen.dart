@@ -1,9 +1,8 @@
-
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
-import '../providers/data_provider.dart';
 import '../models/course.dart';
+import '../providers/data_provider.dart';
 import '../widgets/subject_card.dart';
 
 class CourseDetailsScreen extends StatelessWidget {
@@ -13,7 +12,7 @@ class CourseDetailsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final course = Provider.of<DataProvider>(context)
+    final Course course = Provider.of<DataProvider>(context)
         .courses
         .firstWhere((course) => course.id == courseId);
 
@@ -45,7 +44,7 @@ class CourseDetailsScreen extends StatelessWidget {
                   return SubjectCard(
                     subject: subject,
                     onTap: () {
-                      print('Tapped on subject: ${subject.title}');
+                      debugPrint('Tapped on subject: ${subject.title}');
                     },
                   );
                 },

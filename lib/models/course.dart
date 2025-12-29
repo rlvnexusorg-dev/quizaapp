@@ -1,3 +1,4 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
 import './subject.dart';
 
 class Course {
@@ -16,4 +17,16 @@ class Course {
     required this.progress,
     required this.subjects,
   });
+
+  factory Course.fromFirestore(DocumentSnapshot<Map<String, dynamic>> snapshot) {
+    final data = snapshot.data()!;
+    return Course(
+      id: snapshot.id,
+      title: data['title'] ?? '',
+      description: data['description'] ?? '',
+      thumbnail: data['thumbnail'] ?? '',
+      progress: (data['progress'] ?? 0.0).toDouble(),
+      subjects: [], // You might need to fetch subjects separately
+    );
+  }
 }
